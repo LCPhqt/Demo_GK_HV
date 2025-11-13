@@ -1,0 +1,18 @@
+.dashboard-container {
+    max-width: 800px;
+    width: 90%;
+  }
+  
+  .welcome-section h2 {
+    color: #333;
+    margin-bottom: 15px;
+  }
+  
+  .user-info p {
+    margin: 10px 0;
+    color: #555;
+  }
+  
+  .user-info strong {
+    color: #333;
+  }
